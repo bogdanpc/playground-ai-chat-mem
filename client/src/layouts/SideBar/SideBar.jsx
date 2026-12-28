@@ -3,7 +3,7 @@ import SvgChevronDoubleLeft from '@/assets/icons/chevronDoubleLeft.svg?react';
 import DocumentIcon from '@/assets/icons/document.svg?react';
 import EmbedIcon from '@/assets/icons/embed.svg?react';
 import ChatIcon from '@/assets/icons/chat.svg?react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 
 const Sidebar = ({ isDrawerOpen, toggleDrawer }) => {
 

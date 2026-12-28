@@ -1,5 +1,5 @@
 import AppRoutes from '@/routes';
-import { BrowserRouter as Router } from "react-router-dom";
+import { BrowserRouter as Router } from "react-router";
 
 import './App.css';
 

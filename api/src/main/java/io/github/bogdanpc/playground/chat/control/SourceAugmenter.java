@@ -1,7 +1,6 @@
 package io.github.bogdanpc.playground.chat.control;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
 import dev.langchain4j.data.embedding.Embedding;
 import dev.langchain4j.data.segment.TextSegment;
 import dev.langchain4j.model.embedding.EmbeddingModel;
@@ -12,6 +11,7 @@ import io.quarkus.logging.Log;
 import io.smallrye.mutiny.Multi;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import tools.jackson.core.JacksonException;
 
 import java.time.Instant;
 import java.util.LinkedHashSet;
@@ -74,7 +74,7 @@ public class SourceAugmenter implements AiResponseAugmenter<String> {
                     var cm = new ChatMessage("delta_" + System.currentTimeMillis(), "delta", t, Instant.now());
                     try {
                         return objectMapper.writeValueAsString(cm);
-                    } catch (JsonProcessingException e) {
+                    } catch (JacksonException e) {
                         Log.error(e);
                         return "";
                     }
@@ -90,7 +90,7 @@ public class SourceAugmenter implements AiResponseAugmenter<String> {
         try {
             var cm = new ChatMessageSources("sources_" + System.currentTimeMillis(), "sources", x, Instant.now());
             return objectMapper.writeValueAsString(cm);
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             Log.error(e);
             return "";
         }

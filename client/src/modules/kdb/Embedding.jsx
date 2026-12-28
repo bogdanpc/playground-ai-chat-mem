@@ -1,5 +1,5 @@
 import { useFetch } from "@/api/useFetch";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router";
 const Embedding = () => {
     const navigate = useNavigate();
     const { id } = useParams();

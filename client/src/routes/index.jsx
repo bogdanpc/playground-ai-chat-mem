@@ -1,5 +1,5 @@
 import { lazy } from "react";
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes } from "react-router";
 import LayoutPublic from "@/layouts/LayoutPublic";
 import LayoutPrivate from "@/layouts/LayoutPrivate";
 import ProtectedRoute from "./ProtectedRoute";

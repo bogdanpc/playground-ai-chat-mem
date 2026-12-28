@@ -1,7 +1,7 @@
 import SvgChevronDoubleRight from '@/assets/icons/chevronDoubleRight.svg?react';
 import ChatIcon from '@/assets/icons/chat.svg?react';
 import DocumentIcon from '@/assets/icons/document.svg?react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 
 const SideBarMini = ({ isDrawerOpen, toggleDrawer }) => {
 

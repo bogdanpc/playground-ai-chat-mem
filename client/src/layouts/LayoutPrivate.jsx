@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { SideBar, SideBarMini } from "./SideBar";
 import TopBar from "@/layouts/TopBar/TopBar";
-import { Outlet } from "react-router-dom";
+import { Outlet } from "react-router";
 import { LoadingProvider } from "./LoadingProvider";
 
 const Layout = ({ children }) => {

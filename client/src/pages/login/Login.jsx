@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { login } from '@/api/client';
 import { isUserAuthenticated } from '@/auth/session-utils';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 
 const Login = () => {
   const [username, setUsername] = useState('');
